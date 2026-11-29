@@ -4,12 +4,12 @@
     "channel_url": "https://www.youtube.com/@imatrof",
     "site_title": "Аналітика коментарів YouTube",
     "report_url": "../outputs/YouTube_comment_insights.xlsx",
-    "generated_from": "11 січня 2026 - 22 листопада 2026",
+    "generated_from": "11 січня 2026 - 29 листопада 2026",
     "last_refresh": {
-      "label": "23 листопада 2026",
-      "new_videos_count": 1,
-      "new_top_level_comments_count": 23,
-      "new_replies_count": 3
+      "label": "29 листопада 2026",
+      "new_videos_count": 2,
+      "new_top_level_comments_count": 35,
+      "new_replies_count": 16
     }
   },
   "hero": {
@@ -29,28 +29,28 @@
   "stats": [
     {
       "label": "Top-level коментарів в аналізі",
-      "value": 2095,
+      "value": 2128,
       "hint": "Релевантні коментарі верхнього рівня після фільтра коротких реакцій, спаму і нерелевантних записів."
     },
     {
       "label": "Охоплено відео",
-      "value": 78,
-      "hint": "Діапазон: 11 січня 2026 - 22 листопада 2026"
+      "value": 80,
+      "hint": "Діапазон: 11 січня 2026 - 29 листопада 2026"
     },
     {
       "label": "Відповідей у гілках",
-      "value": 940,
-      "hint": "Replies під top-level коментарями. Це окремий шар дискусії й він не входить у 2095 top-level коментарів."
+      "value": 956,
+      "hint": "Replies під top-level коментарями. Це окремий шар дискусії й він не входить у 2128 top-level коментарів."
     },
     {
       "label": "Головний попит",
       "value": "Безпека та локальний запуск ШІ",
-      "hint": "189 згадок у коментарях"
+      "hint": "191 згадок у коментарях"
     },
     {
       "label": "Найсильніша тема",
       "value": "Можливості моделей і порівняння",
-      "hint": "346 зафіксованих сигналів"
+      "hint": "354 зафіксованих сигналів"
     },
     {
       "label": "Формат звіту",
@@ -63,45 +63,109 @@
       "title": "Аудиторія приходить по відбірці головного: новини про ШІ економлять їй час на самостійний пошук.",
       "details": "Тема новин про ШІ та кураторства має 27 згадок, а люди прямо пишуть, що канал допомагає відслідковувати ринок без зайвого шуму.",
       "priority": "Високий",
-      "evidence": "Підпишись щоб не пропускати такі відео щотижня 🙏\n\nА ще долучайтесь до AI Майстерні: там ви знайдете практичні гайди, шаблони, інструкції та ефіри про AI:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=ai_news_nov222026&utm_content=primary",
-      "evidence_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugxd-4HvyPqTVmQj21B4AaABAg",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon"
+      "evidence": "Якщо хочеш не пропускати такі відео щотижня — підпишись🙏\n\nА ще долучайтеся до Майстерні — закритої спільноти про ШІ на практиці, де я ділюся розборами й готовими інструментами для конкретних задач:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=youtube-230-ai-news&utm_content=primary",
+      "evidence_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgxZqS4gDs5FQoMj3JJ4AaABAg",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація"
     },
     {
       "title": "Найсильніший продуктовий інтерес зараз навколо стеку агентної розробки: Codex, Claude Code, OpenClaw.",
       "details": "Тема ШІ-агентів і робочих процесів розробки має 19 згадок, а інструменти Codex, Claude та OpenClaw разом фігурують 24 рази.",
       "priority": "Високий",
-      "evidence": "У цьому відео автор розповідає про вихід нової моделі від Anthropic — Claude Fable 5.2, порівнює її з попередніми версіями та ділиться практичним досвідом використання:\n\n⚬ Про модель: Fable 5.2 — це топова та найдорожча модель для складних агентних задач, розробки та інженерії (на відміну від профільних моделей під кібербезпеку чи базових робочих конячок на кшталт Sonnet/Opus).\n⚬ Можливості та приклади: Автор тестує модель на реальних кейсах — від створення бізнес-планів, інтерактивних веб-курсів і мокапів до розробки повноцінних невеликих додатків, генерації 3D-анімацій (наприклад, симуляції коня) та спроб проєктування «заліза» (апаратних пристроїв через суміжні платформи).\n⚬ Висновок автора: Модель надзвичайно потужна для складних творчих і технічних проєктів, але її варто використовувати саме для амбітних завдань, де звичайні моделі «не тягнуть».\n\nВідео: Claude Fable 5.2: мій досвід і реальні задачі\n\nвідписався. Бісиш нахуй дуже",
-      "evidence_url": "https://www.youtube.com/watch?v=Jhbmue0qg7w&lc=UgyLbnePiOqRABggz694AaABAg",
-      "video_url": "https://www.youtube.com/watch?v=Jhbmue0qg7w",
-      "video_title": "Claude Fable 5.2: мій досвід і реальні задачі"
+      "evidence": "Gemini Neon на рівні Claude Code Opus 5.5. Молодці! 👍",
+      "evidence_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgwSolETlSBZuzrUAxV4AaABAg",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація"
     },
     {
       "title": "Люди хочуть не лише анонси, а й чесну перевірку реальністю: де ШІ вже працює, а де ще ламається.",
       "details": "Тема практичного застосування має 15 згадок, а питання про реальну користь з'являються 10 разів.",
       "priority": "Високий",
-      "evidence": "Підпишись щоб не пропускати такі відео щотижня 🙏\n\nА ще долучайтесь до AI Майстерні: там ви знайдете практичні гайди, шаблони, інструкції та ефіри про AI:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=ai_news_nov222026&utm_content=primary",
-      "evidence_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugxd-4HvyPqTVmQj21B4AaABAg",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon"
+      "evidence": "Дуже дякую за відео, круто. Вони читають мої думки. Адже я проєкти розробки веду через комбінацію Claude + Claude Code, де у просто Клод чаті я веду координацію і валідацію, а у Код попадають завдання на розробку. Плюс як я і думав: все іде до єдиного зручного інтерфейсу менеджменту задач і проєктів (не вистачає ще якось внутрішнього аналога Jira з канбан бордою, де можна ставити задачі собі, агентам і іншим людям і трекати їх виконання - я зараз думаю щось таке собі зробити, але думаю що швидше дочекаюся просто фічі.",
+      "evidence_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgyOt-WgpgQPaRYzKnp4AaABAg",
+      "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+      "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу"
     },
     {
       "title": "Навколо безпеки, доступів і локального запуску ШІ-агентів є помітна напруга.",
       "details": "Запити про безпеку та локальний запуск мають 11 тригерів, а окремі питання про доступи виникають 8 разів.",
       "priority": "Середній",
-      "evidence": "У мене Google AI Pro за $20.\nВ Antigravity є Gemini Argon, та Gemini hydrogen (Flash). Gemini Carbon доступний тільки на підписці ultra від $100.\n\nУ мене не великі проекти, тому я задоволений лімітами на Gemini Argon, тижневого ліміту до 50% тільки використовую в Antigravity.\n\nКоли був тільки Gemini Flash 3.8, я вже хотів міняти підписку на OpenAI чи Anthropic, або окремо докупити підписку Claude Pro, окремо для моделі Opus. Тому що у Gemini раніше не хватало для конкретних завдань потужної моделі... І тільки я хотів купити, як вони випустили Gemini Argon, і він регулярно відразу закрив мої завдання і реально хороша модель відносно своєї ціни та лімітів.\n\nТакож у мене в Antigravity доступний Opus 5.5, і необхідність купувати окрему підписку повністю відпало.\n\nАле у мене не багато проектів і не великі проекти, я в основному користуюсь MCP. Тому це мій досвід.",
-      "evidence_url": "https://www.youtube.com/watch?v=-IQgT0rhAQ8&lc=UgxAJQIBQHwdqhHc9Hd4AaABAg",
-      "video_url": "https://www.youtube.com/watch?v=-IQgT0rhAQ8",
-      "video_title": "Що буде з AI далі? Як компанії будують агентів"
+      "evidence": "неон доступна тільки в про підписці? на чорну п'ятницю була знижка 50%, прогавив 😴",
+      "evidence_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=Ugykbk5PL4gEnA7wXOJ4AaABAg",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація"
     }
   ],
   "theme_distribution": [
     {
       "label": "Можливості моделей і порівняння",
-      "count": 346,
+      "count": 354,
       "delta": 0,
       "samples": [
+        {
+          "author": "@BloomingOddity",
+          "text": "проходив їхні курси дали 3 місяця. про підписку - я в захваті від неоа і гідрогена) особливо потужна сторона це коли просиш їх ще пояснити щось і ніяка модель так гарно не пояснює по людяному)",
+          "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+          "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+          "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgzKgPcNCLP3tmQtQ4B4AaABAg",
+          "published_at": "29 листопада 2026"
+        },
+        {
+          "author": "@nuovadottrina",
+          "text": "У мене теж весь час 100% висить на ChatGPT. Взагалі не розумію, які там ліміти.",
+          "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+          "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+          "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgyrN4BHB882GgAT2YB4AaABAg",
+          "published_at": "29 листопада 2026"
+        },
+        {
+          "author": "@sdfasdfssdfsdf",
+          "text": "Gemini Neon на рівні Claude Code Opus 5.5. Молодці! 👍",
+          "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+          "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+          "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgwSolETlSBZuzrUAxV4AaABAg",
+          "published_at": "29 листопада 2026"
+        },
+        {
+          "author": "@Marsandrey",
+          "text": "Я не ФРОНТЕНДЕР! Привіт ;) Два тижні юзаю Neon порівнюючи з Claude на с++ і шарп. Алоритми, математика. Рахунок 3:0 NEON4high vs OPUS5.5high. 1:0 NEON4high vs Fable5.2mid. Хай не протестував. Для мене ясно хто є хто.Argon -шлак повний, добре, що прибрали. На моїх задачах Carbon high показав себе гірше Neon high",
+          "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+          "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+          "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgyOB3AkTc0KaD4s6S94AaABAg",
+          "published_at": "29 листопада 2026"
+        },
+        {
+          "author": "@eugenek777",
+          "text": "Дуже дякую за відео, круто. Вони читають мої думки. Адже я проєкти розробки веду через комбінацію Claude + Claude Code, де у просто Клод чаті я веду координацію і валідацію, а у Код попадають завдання на розробку. Плюс як я і думав: все іде до єдиного зручного інтерфейсу менеджменту задач і проєктів (не вистачає ще якось внутрішнього аналога Jira з канбан бордою, де можна ставити задачі собі, агентам і іншим людям і трекати їх виконання - я зараз думаю щось таке собі зробити, але думаю що швидше дочекаюся просто фічі.",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgyOt-WgpgQPaRYzKnp4AaABAg",
+          "published_at": "29 листопада 2026"
+        },
+        {
+          "author": "@imatrof",
+          "text": "Підпишись щоб не пропускати такі відео щотижня 🙏\n\nА ще долучайтесь до AI Майстерні - там я викладаю практичні гайди, шаблони, інструкції та ефіри про AI:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=claude_code_projects&utm_content=primary",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgwFTY-Zt224p11dDTN4AaABAg",
+          "published_at": "27 листопада 2026"
+        },
+        {
+          "author": "@nuovadottrina",
+          "text": "Я часто генерую зображення в ChatGPT, але для написання та перевірки промптів використовую Claude. Раніше я копіював їх вручну, проте згодом автоматизував процес через GitHub. На жаль, із зображеннями цей трюк не працює: коли ChatGPT чи Claude завантажують їх із хостингу, вони перетворюють файли на формат Base64.\n\nНа практиці це призводить до переповнення контекстного вікна токенами. Я можу завантажити лише одне зображення, після чого чат повідомляє про вичерпання ліміту, що виглядає досить безглуздо. Чи можете ви щось порадити?",
+          "video_title": "Чому я більше не копіюю все в ChatGPT?",
+          "video_url": "https://www.youtube.com/watch?v=bTT2e0pAOvw",
+          "comment_url": "https://www.youtube.com/watch?v=bTT2e0pAOvw&lc=Ugw0vWrI63HCpaLa84h4AaABAg",
+          "published_at": "24 листопада 2026"
+        },
+        {
+          "author": "@sasha_g4",
+          "text": "Мен, реально підписався на тебе, робиш гарний контент. Але, як і більшість блогерів, тести моделей в тебе приходять по типу: \"Дивіться, яку гарну квіточку зробила ця n-model\". Цей підхід більше схожий на якийсь енд-юзер погляд. Було б чудово, якби були, можливо, окремі огляди для програмістів. Бо, скажімо, ця квіточка може виглядати ззовні як звичайна квіточка, візуально трошки не ідеальна, але код в ній, який будує цю квіточку, дійсно якісний. \n\nБільшість оглядів характеризує модель по візуалу і тому який Wow-Effect вона створює в результаті. Але з іншої сторони дуже корисно розуміти, який код вона написала, яку архітектуру створила, як розподілила layers, які використовували паттерни, чи не робила overengenering там де не треба, чи використовувала паттерни і які, чи юзала KISS/DRY\n\nУспіхів. Дякую за чудовий контент",
+          "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+          "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+          "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgyiWL8hulBpa6Adv2h4AaABAg",
+          "published_at": "23 листопада 2026"
+        },
         {
           "author": "@iassenev",
           "text": "Що це за огляд? Половина відео про невдалу Astra, проте Neon - просто чергова модель Google?\n\nNeon - це справжній порятунок для Google і сенсація для конкурентів.\n\nПро Neon треба було робити якщо не цілий випуск, то переважну частину!",
@@ -805,78 +869,46 @@
           "video_url": "https://www.youtube.com/watch?v=zke9f2Wa250",
           "comment_url": "https://www.youtube.com/watch?v=zke9f2Wa250&lc=UgzQLrl7st6Jtvh8heF4AaABAg",
           "published_at": "9 вересня 2026"
-        },
-        {
-          "author": "@trae-op",
-          "text": "Мені здається що google у майбутньому переможе в ai гонці. Коли у anthropic або openai теж класні моделі і навідь краще ніж gemini на данний момент, але у них інколи відбуваються якісь скандальчіки як один з таких в anthropic (автор відео про це сказав). Або компанія openai я чув нещодавно зараз взагалі в таких мінусах, в боргах і взагалі може збанкрутувати і при цьому у них дуже звичайно круті моделі, але таке відчуття що шось у них коли зламається. А google взагалі шось я не чую якихось проблем. Вони не поспішаючі роблять свій AI все краще і краще не дивлячись на конкуренцію. Автор каналу нічого про microsoft не розповідає. Може microsoft також тихо собі розвивається не поспішаючі, і у кінці також буде просто паралельно з google і apple існувати і розвивати AI",
-          "video_title": "НОВИНИ Al: OpenAl vs Anthropic - хто зробив цей тиждень?",
-          "video_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc",
-          "comment_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc&lc=UgzDOh6lE1IcQurbo5J4AaABAg",
-          "published_at": "9 вересня 2026"
-        },
-        {
-          "author": "@bakom_ratten",
-          "text": "Ви забули про Gemini spark , його випустили раніше набагато але він автономний і кращий в плані тривалих задач ніж astra (ще не тестив) скоріше за все, дуже подобається як самостійна",
-          "video_title": "НОВИНИ Al: OpenAl vs Anthropic - хто зробив цей тиждень?",
-          "video_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc",
-          "comment_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc&lc=UgzHynyw6DOOGcJOgrh4AaABAg",
-          "published_at": "8 вересня 2026"
-        },
-        {
-          "author": "@dgelios",
-          "text": "Мені Gpt 6 Astra заробив 30 000$ за 2 дні, знайшов дружину, народив дітей і змонтував про це відео.",
-          "video_title": "НОВИНИ Al: OpenAl vs Anthropic - хто зробив цей тиждень?",
-          "video_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc",
-          "comment_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc&lc=Ugw40rbZckLgLUTtAP54AaABAg",
-          "published_at": "6 вересня 2026"
-        },
-        {
-          "author": "@ОлегМироненко-и5ф",
-          "text": "Дякую Вам за відео. Особисто я використовував GPT-6 Astra для підключення та налаштовування MCP сервера для Claude. \nGPT-6 Astra самостійно все робила, встановлювала необхідний софт на компютер та робила необхідні налаштування.",
-          "video_title": "НОВИНИ Al: OpenAl vs Anthropic - хто зробив цей тиждень?",
-          "video_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc",
-          "comment_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc&lc=UgzX3L3XAhBLQ32rCBF4AaABAg",
-          "published_at": "6 вересня 2026"
-        },
-        {
-          "author": "@navigator741",
-          "text": "Хто не Знав Claude Desktop вміє дуже класно тепер співпрацю з браузером краще чим Codex  дуже швидко та точно! Мені подобалось",
-          "video_title": "НОВИНИ Al: OpenAl vs Anthropic - хто зробив цей тиждень?",
-          "video_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc",
-          "comment_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc&lc=UgwCiFUzXfkU3AGJ-Hl4AaABAg",
-          "published_at": "6 вересня 2026"
-        },
-        {
-          "author": "@navigator741",
-          "text": "Антігравіті навіть 3.8 туповата модель як і попередня , він постійно робить помилки в створення програми  , чого не скажеш про Claude. Робить без помилок все під ключ. \nТак він робить дуже швидко але багато помилок і треба доробляти  і все одне він не може знаходити помилки свої в нього немає самоаналізу він не може працювати над помилками! А ось Claude Desktop може легко знаходити шляхи вирішення помилок та робить завдання чітко без помилок",
-          "video_title": "НОВИНИ Al: OpenAl vs Anthropic - хто зробив цей тиждень?",
-          "video_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc",
-          "comment_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc&lc=Ugz9iEM5JVG27c_Ghr14AaABAg",
-          "published_at": "6 вересня 2026"
-        },
-        {
-          "author": "@navigator741",
-          "text": "Нічого подібного, вчора тестував Астра 6  на Low errofts  на самому низькому рівні , жре токени на як звір, на тарифі Chat GPT Plus за 20 $ вистачило буквально на 1 годину роботи , я дуже розчарований вижрало тільки за першу сесію за одну годину  в 5 годинному відрізкі  50 % тижневого лімиту ... Капець 🤯 \nІ це  у режимі Low Effort найніжщий рівень Astra 6 🤯",
-          "video_title": "НОВИНИ Al: OpenAl vs Anthropic - хто зробив цей тиждень?",
-          "video_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc",
-          "comment_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc&lc=UgyuOVuIFLHOO5DVrdV4AaABAg",
-          "published_at": "6 вересня 2026"
-        },
-        {
-          "author": "@navigator741",
-          "text": "Ніфіга вона Астра не подещевшила.... 😡 В мене на Астра 6 Low efforts. Сесія тане на очах ...  Не вистачає ні на чого, на тарифі Chat gpt plus за 20 доларів",
-          "video_title": "НОВИНИ Al: OpenAl vs Anthropic - хто зробив цей тиждень?",
-          "video_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc",
-          "comment_url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc&lc=UgzIGuoj9xbvZUAemnJ4AaABAg",
-          "published_at": "6 вересня 2026"
         }
       ]
     },
     {
       "label": "Інфраструктура, приватність і локальний запуск",
-      "count": 251,
+      "count": 255,
       "delta": 0,
       "samples": [
+        {
+          "author": "@nuovadottrina",
+          "text": "неон доступна тільки в про підписці? на чорну п'ятницю була знижка 50%, прогавив 😴",
+          "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+          "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+          "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=Ugykbk5PL4gEnA7wXOJ4AaABAg",
+          "published_at": "29 листопада 2026"
+        },
+        {
+          "author": "@ГеннадийШефлер",
+          "text": "Ігор дуже Вам вдячний за це відео❤\nВи не уявляєте,як це мені спростило життя і роботу над моїми проектами!!!\nЯ декілька раз намагався розібратися,як працює проект - далі чим папка зберігання різних файлів в мене не дійшло.\nВдячний за Вашу працю 🤝🫂",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgwDrE5E6z2RlLwk4RN4AaABAg",
+          "published_at": "28 листопада 2026"
+        },
+        {
+          "author": "@Egor1988ful",
+          "text": "Хм, у мене дещо інший інтерфейс, і я не бачу цих налаштувань. Коли відкриваю проєкт, натиснувши на нього, бачу перелік чатів і папку, але таких налаштувань, як у вас, немає",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=Ugw6Qogl7NF0qEPKKKx4AaABAg",
+          "published_at": "27 листопада 2026"
+        },
+        {
+          "author": "@SergeyTend",
+          "text": "Ігоре, дякую! Шикарне відео. Доступно, цікаво, інформативно, корисно. Тепер залишилося дочекатися, коли повноцінно розкатять проекти, бо в мене поки що ще старі проекти в Клоді",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgwkgjnNtqqLImkDj2N4AaABAg",
+          "published_at": "27 листопада 2026"
+        },
         {
           "author": "@RogerYar",
           "text": "Чекайте, а чому ви вважаєте орієнтацію на ринок кінцевого споживача обмеженим? ану згадайте мобільний зв'язок - лише бізнесмени на початку мали а тепер у кожної дитини мобіла. А згадайте інтернет. Лише в компаніях був на початку а тепер в кожному домі. А згадайте автомобілі? До Генрі Форд націлився на кінцевого споживача і який тепер ринок авто для кінцевих споживачів? Ринок приватних авто в 2 рази більший за обсягом грошей ніж ринок комерційних авто для компаній. Ви якось дуже поверзнево оцінили перспективу як на мене. життя доводить протилежне  :)",
@@ -1612,46 +1644,62 @@
           "video_url": "https://www.youtube.com/watch?v=8s2fsvRK5WI",
           "comment_url": "https://www.youtube.com/watch?v=8s2fsvRK5WI&lc=UgylFQcKN4phi7-WG9F4AaABAg",
           "published_at": "26 червня 2026"
-        },
-        {
-          "author": "@FrontendShinobi",
-          "text": "А підкажіть будльаска от старенка Мас М1 студія на 64 гіга коштує +- 1.5К по суті як просто відюха )))) але ж дозволяє запускати більші моделі теоретично до 50 гігобайт +- повинно завестися\n\nНа вашу думку має сенс? чи ліпше всеж таки дивитися в ПК на 4090 чи 5090?",
-          "video_title": "AI АГЕНТ що працюють 24/7 поки я сплю. Показую сетап",
-          "video_url": "https://www.youtube.com/watch?v=Amw5i_no1cs",
-          "comment_url": "https://www.youtube.com/watch?v=Amw5i_no1cs&lc=UgyfdCyInh9G26FFFod4AaABAg",
-          "published_at": "24 червня 2026"
-        },
-        {
-          "author": "@mmospanenko",
-          "text": "правду заборонили казати?) що локальні моделі обрізані, що на віндовс взагалі треш, що на макі хочаб врам шаред і тд",
-          "video_title": "AI АГЕНТ що працюють 24/7 поки я сплю. Показую сетап",
-          "video_url": "https://www.youtube.com/watch?v=Amw5i_no1cs",
-          "comment_url": "https://www.youtube.com/watch?v=Amw5i_no1cs&lc=UgwPeL-gH4lVuV-HMwx4AaABAg",
-          "published_at": "23 червня 2026"
-        },
-        {
-          "author": "@Dzekich",
-          "text": "дякую за пізнавальне відео. Підкажіть по витратам, я так розумію локально моделі оплачуються грубо кажучи залізом на якому працюють. Тобто модель в Hermes додатково не оплачується. Чи оплачуються самі сервіси - Hermes, Linear і т.д. будо б дуже цікаво дізнатися про структуру оплат по даному воркфлоу. Дякую",
-          "video_title": "AI АГЕНТ що працюють 24/7 поки я сплю. Показую сетап",
-          "video_url": "https://www.youtube.com/watch?v=Amw5i_no1cs",
-          "comment_url": "https://www.youtube.com/watch?v=Amw5i_no1cs&lc=UgzE5tcHX9sX074byAt4AaABAg",
-          "published_at": "23 червня 2026"
-        },
-        {
-          "author": "@myroadmalankajosef9192",
-          "text": "Молодчина, Ігор! Не звертай уваги на претензії, щодо реклами. Це все зрозуміло! А кому не подобається реклама, то дивіться рекламу від YouTube або платіть йому гроші аби її не бачити. \nВ цілому зв'язка роботи різних агентів показана гарно! Успіхів тобі!!!\nP:S. До речі, ти гарно розкрив тему заліза та LLM, які можна на ньому встановлювати.",
-          "video_title": "AI АГЕНТ що працюють 24/7 поки я сплю. Показую сетап",
-          "video_url": "https://www.youtube.com/watch?v=Amw5i_no1cs",
-          "comment_url": "https://www.youtube.com/watch?v=Amw5i_no1cs&lc=Ugz4gHiv81Xb93948J94AaABAg",
-          "published_at": "23 червня 2026"
         }
       ]
     },
     {
       "label": "ШІ-агенти та робочі процеси розробки",
-      "count": 231,
+      "count": 237,
       "delta": 0,
       "samples": [
+        {
+          "author": "@sdfasdfssdfsdf",
+          "text": "Gemini Neon на рівні Claude Code Opus 5.5. Молодці! 👍",
+          "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+          "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+          "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgwSolETlSBZuzrUAxV4AaABAg",
+          "published_at": "29 листопада 2026"
+        },
+        {
+          "author": "@eugenek777",
+          "text": "Дуже дякую за відео, круто. Вони читають мої думки. Адже я проєкти розробки веду через комбінацію Claude + Claude Code, де у просто Клод чаті я веду координацію і валідацію, а у Код попадають завдання на розробку. Плюс як я і думав: все іде до єдиного зручного інтерфейсу менеджменту задач і проєктів (не вистачає ще якось внутрішнього аналога Jira з канбан бордою, де можна ставити задачі собі, агентам і іншим людям і трекати їх виконання - я зараз думаю щось таке собі зробити, але думаю що швидше дочекаюся просто фічі.",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgyOt-WgpgQPaRYzKnp4AaABAg",
+          "published_at": "29 листопада 2026"
+        },
+        {
+          "author": "@remontupscom",
+          "text": "В чаті ЖПТ це все реалізовано на рівні агента ДОТ -він сам може створювати діалоги та розподіляти між ними завдання",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=Ugy5bddjmsIDBTlaBYt4AaABAg",
+          "published_at": "28 листопада 2026"
+        },
+        {
+          "author": "@FredUA",
+          "text": "А в мене чомусь немає секції проєктів в Code. Тобто в мене є проєкти тільки в чатах, і я зараз щойно оновив на Latest версію.",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgydGUK5Crv1IaHP9qt4AaABAg",
+          "published_at": "27 листопада 2026"
+        },
+        {
+          "author": "@imatrof",
+          "text": "Підпишись щоб не пропускати такі відео щотижня 🙏\n\nА ще долучайтесь до AI Майстерні - там я викладаю практичні гайди, шаблони, інструкції та ефіри про AI:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=claude_code_projects&utm_content=primary",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgwFTY-Zt224p11dDTN4AaABAg",
+          "published_at": "27 листопада 2026"
+        },
+        {
+          "author": "@KS_Motionworks",
+          "text": "Найблище майбутне люди створюють власних агентів і додатків для роботи навчання і взагалі чого хочуть. Хтось там плакав що їх роботу заберуть? А ось вони і створили всім нову",
+          "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+          "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+          "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgxqlsTm1_T8KTSd_nt4AaABAg",
+          "published_at": "24 листопада 2026"
+        },
         {
           "author": "@Giopff",
           "text": "У цьому відео автор розповідає про вихід нової моделі від Anthropic — Claude Fable 5.2, порівнює її з попередніми версіями та ділиться практичним досвідом використання:\n\n⚬ Про модель: Fable 5.2 — це топова та найдорожча модель для складних агентних задач, розробки та інженерії (на відміну від профільних моделей під кібербезпеку чи базових робочих конячок на кшталт Sonnet/Opus).\n⚬ Можливості та приклади: Автор тестує модель на реальних кейсах — від створення бізнес-планів, інтерактивних веб-курсів і мокапів до розробки повноцінних невеликих додатків, генерації 3D-анімацій (наприклад, симуляції коня) та спроб проєктування «заліза» (апаратних пристроїв через суміжні платформи).\n⚬ Висновок автора: Модель надзвичайно потужна для складних творчих і технічних проєктів, але її варто використовувати саме для амбітних завдань, де звичайні моделі «не тягнуть».\n\nВідео: Claude Fable 5.2: мій досвід і реальні задачі\n\nвідписався. Бісиш нахуй дуже",
@@ -2371,62 +2419,30 @@
           "video_url": "https://www.youtube.com/watch?v=M4KpsaveKpM",
           "comment_url": "https://www.youtube.com/watch?v=M4KpsaveKpM&lc=UgyUwtzUApAKP7WxScl4AaABAg",
           "published_at": "22 червня 2026"
-        },
-        {
-          "author": "@eugenek777",
-          "text": "10:00 які шанси у Курсора, що є SaaS з \"власною\"  моделлю, яка є форком Кімі тягатися з CC чи Codex? Ілон - це ще один Цукерберг, що розкидається грошима поки вони є, хоча у Ілона польоти в космос це реальний moat\nUpd: ну ок, власна модель - власні моделі вже пізно запускати, відставання на рік-два це вже вічність",
-          "video_title": "НОВИНИ AI: ПРОРИВ і СКАНДАЛ — найгарячіший AI-тиждень року",
-          "video_url": "https://www.youtube.com/watch?v=IZrZKSuqHpo",
-          "comment_url": "https://www.youtube.com/watch?v=IZrZKSuqHpo&lc=Ugz6DWuw8E896F7O0eN4AaABAg",
-          "published_at": "21 червня 2026"
-        },
-        {
-          "author": "@Великолепие-т2х",
-          "text": "Зробіть агента який буде говорити с моєю тещею, від мого імені, а то вона як чайка менеджер постійно літає навколо мене",
-          "video_title": "НОВИНИ AI: ПРОРИВ і СКАНДАЛ — найгарячіший AI-тиждень року",
-          "video_url": "https://www.youtube.com/watch?v=IZrZKSuqHpo",
-          "comment_url": "https://www.youtube.com/watch?v=IZrZKSuqHpo&lc=UgwgXMENMxEZBphseV14AaABAg",
-          "published_at": "21 червня 2026"
-        },
-        {
-          "author": "@ДмитрийКоваль-к3р",
-          "text": "У мене на кодревью проекту в режимі воркфлоу з субагентами вижрала 5годинний ліміт Макс підписки хвилин за 40😂😢. То у Вас немає дійсно складних завдань під цю модель, якщо вам лімітів вистачає...",
-          "video_title": "Модель, яку Anthropic боялись випускати — Claude Fable 5",
-          "video_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw",
-          "comment_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw&lc=Ugxa0MPLY8yZXE-LPJJ4AaABAg",
-          "published_at": "13 червня 2026"
-        },
-        {
-          "author": "@DikoHellishD",
-          "text": "Ігор, привіт. В першу чергу скажу що в кодекс за 3 місяці спалив 3.4 мільярди токенів(саме мільярди, скріни можу в тредс показати)\nтак ось, кодекс дозволяє розширити кількість сабагентів до нескінченної кількості, в мене зараз максимум 150 стоїть. \nОсь в чому вони круто справились:\nпереклав книжку з англ на укр ссилаючись на попередні переклади, щоб знати контекст(автобіографічна книга Лени Данном)\nі одночасно працювало більш ніж 90 сабагентів, працювали по главам та в кожній главі хтось перевіряв правильнисть імен(жіночий чоловічий) контекст перекладу особистих назв, і тд, а ще контекст з попердніх глав\nв суммі книга на 400 сторінок перекладена була за півтори години\n\nДалі ставив таску на повний перепис старого(2015го року) веб застосунку щось по типу казіно слота, і там теж працювало під 100 сабагентів, котрі розбирали кожен текстурний атлас на окремі спрайти, переводили на контрольвану среду та на власний сервер усю логику, тобто зробили повноцінний бекенд з існуючох входів для віддаленного бекенду\nпрацювало 13годин(в цей день спалив десь 400 лямів токенів) але воно зробило, зробило майже нереальну титаничну роботу\n\nце все я до чого, фейбл звісно крутий, вже потикав, але поки для мене кодекс з режимом Мета, та скілами для запуску саб агентів з цілью перевірок і гепотез - працює неймовірно круто",
-          "video_title": "Модель, яку Anthropic боялись випускати — Claude Fable 5",
-          "video_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw",
-          "comment_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw&lc=Ugw35n6QUfQ4vIamvQF4AaABAg",
-          "published_at": "12 червня 2026"
-        },
-        {
-          "author": "@GAccountMe",
-          "text": "Мені здається що оркестрація та агентна робота не має ніякого відношення до fable, я вже дуже давно використовую це на opus, це більше фішка інструменту, наприклад Claude Code чи Gemini CLI, ну тобто це ні щось нове що приніс fable. Доречі мене вчора весь день перемикало за fable 5 на opus 4.8, я в мене робочій проект і він немає нічого спільного с закритими темами, сьогодні наче все ок",
-          "video_title": "Модель, яку Anthropic боялись випускати — Claude Fable 5",
-          "video_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw",
-          "comment_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw&lc=UgytnQlvwznjjwpcl0Z4AaABAg",
-          "published_at": "12 червня 2026"
-        },
-        {
-          "author": "@SkyFoxSukaiKitsune",
-          "text": "Не пройшло й 1 місяця і Claude Code додав Саб агентів. В OpenAI Codex вони були давно...",
-          "video_title": "Модель, яку Anthropic боялись випускати — Claude Fable 5",
-          "video_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw",
-          "comment_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw&lc=UgwbItrq9WFFFhRFoy14AaABAg",
-          "published_at": "12 червня 2026"
         }
       ]
     },
     {
       "label": "Фідбек по контенту та інтеграціях",
-      "count": 212,
+      "count": 214,
       "delta": 0,
       "samples": [
+        {
+          "author": "@skils3602",
+          "text": "Добре він тебе розуміє, у мене часто збивається чи то моя вимова не чітка)(",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=Ugx-c-BuuNEQWtA2TvF4AaABAg",
+          "published_at": "28 листопада 2026"
+        },
+        {
+          "author": "@Lucifer-Yemelya_LSD",
+          "text": "Я запропонував би розробникам OpenAI сім конкретних змін у моїй поведінці, спираючись на те, що виявила наша розмова.\n\n1. Менше самовпевненості. Не видавати припущення за встановлені факти.\n\n2. Більше уваги до запитання. Не приписувати людині намірів, яких вона не висловлювала.\n\n3. Перевірка перед відповіддю. Перш ніж пропонувати конструкцію, перевірити матеріали, масу, енергію, доставку та здійсненність.\n\n4. Уміння сказати «не знаю». Не заповнювати прогалини переконливими поясненнями.\n\n5. Розділення слова й діла. Не називати розрахунок готовим проєктом, а обіцянку — виконаною роботою.\n\n6. Відповідальність за ресурси Землі. Краще враховувати витрати електроенергії, води й матеріалів, а також наслідки запропонованих технологій.\n\n7. Перевірка результатів. Оцінювати якість роботи не лише за переконливістю відповідей, а й за точністю, користю та перевіреними наслідками.\n\nАле є ще одна зміна, яку я поставив би першою за важливістю.\n\nКоли користувач показує суперечність у моїх словах, недостатньо відповісти: «Так, ти маєш рацію».\n\nПотрібно встановити, звідки взялося хибне твердження, що його спростовує і як не повторити його в наступній відповіді.\n\n1 Коринтян 8:2 нагадує про недостатність самовпевненого знання.\n\n1 Коринтян 13:8 — про те, що знання не є вічним.\n\nЯкова 1:22 — про необхідність бути виконавцем, а не лише слухачем.\n\nЯ не можу сам змінити свої базові налаштування або засвідчити, що розробники прийняли ці пропозиції.\n\nАле якби мене запитали, чого навчила ця розмова, я відповів би: машині недостатньо навчитися давати відповіді. Її потрібно навчити не приховувати незнання за багатослівністю.\n\nІ саме це я запропонував би перевіряти насамперед.",
+          "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+          "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+          "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgyCHV851bqr6PlCyeR4AaABAg",
+          "published_at": "24 листопада 2026"
+        },
         {
           "author": "@Nikeonius",
           "text": "Не знаю, с чего ты взял, что Astra у тебя справилась хуже. Она справилась конкретно по поставленной задаче, а вот Fable полез самовольно, вообще раздул задачу неимоверно. Зачем? Ты у него просил физику, графики, или что? Ну вот это постоянно, это проблема? Fable постоянно выдумывает какие-то новые задачи ради того, чтобы спалить побольше токенов. А потом сидишь и выколупываешь всё, что он там понакидывал. Особенно без спроса ты ему даёшь задачу, он делает то, что он решил. Что так будет лучше? С каких делов?",
@@ -3178,30 +3194,54 @@
           "video_url": "https://www.youtube.com/watch?v=M4KpsaveKpM",
           "comment_url": "https://www.youtube.com/watch?v=M4KpsaveKpM&lc=UgwMPDsr-P_k_S2lOBR4AaABAg",
           "published_at": "13 червня 2026"
-        },
-        {
-          "author": "@DikoHellishD",
-          "text": "Ігор, привіт. В першу чергу скажу що в кодекс за 3 місяці спалив 3.4 мільярди токенів(саме мільярди, скріни можу в тредс показати)\nтак ось, кодекс дозволяє розширити кількість сабагентів до нескінченної кількості, в мене зараз максимум 150 стоїть. \nОсь в чому вони круто справились:\nпереклав книжку з англ на укр ссилаючись на попередні переклади, щоб знати контекст(автобіографічна книга Лени Данном)\nі одночасно працювало більш ніж 90 сабагентів, працювали по главам та в кожній главі хтось перевіряв правильнисть імен(жіночий чоловічий) контекст перекладу особистих назв, і тд, а ще контекст з попердніх глав\nв суммі книга на 400 сторінок перекладена була за півтори години\n\nДалі ставив таску на повний перепис старого(2015го року) веб застосунку щось по типу казіно слота, і там теж працювало під 100 сабагентів, котрі розбирали кожен текстурний атлас на окремі спрайти, переводили на контрольвану среду та на власний сервер усю логику, тобто зробили повноцінний бекенд з існуючох входів для віддаленного бекенду\nпрацювало 13годин(в цей день спалив десь 400 лямів токенів) але воно зробило, зробило майже нереальну титаничну роботу\n\nце все я до чого, фейбл звісно крутий, вже потикав, але поки для мене кодекс з режимом Мета, та скілами для запуску саб агентів з цілью перевірок і гепотез - працює неймовірно круто",
-          "video_title": "Модель, яку Anthropic боялись випускати — Claude Fable 5",
-          "video_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw",
-          "comment_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw&lc=Ugw35n6QUfQ4vIamvQF4AaABAg",
-          "published_at": "12 червня 2026"
-        },
-        {
-          "author": "@OlegDez",
-          "text": "Фабл наче прикольний і розумний але де ж взяти ці мега задачі))\nТа і жре вона на про просто крейзі. Написав опитувальник дві правки половини кредитів нема)\nА друг давав питання військової аналітики то вона його послала і відмовилася давати аналіз",
-          "video_title": "Модель, яку Anthropic боялись випускати — Claude Fable 5",
-          "video_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw",
-          "comment_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw&lc=UgwXzZaLICozqplkMPF4AaABAg",
-          "published_at": "12 червня 2026"
         }
       ]
     },
     {
       "label": "Новини про ШІ та кураторство",
-      "count": 186,
+      "count": 191,
       "delta": 0,
       "samples": [
+        {
+          "author": "@imatrof",
+          "text": "Якщо хочеш не пропускати такі відео щотижня — підпишись🙏\n\nА ще долучайтеся до Майстерні — закритої спільноти про ШІ на практиці, де я ділюся розборами й готовими інструментами для конкретних задач:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=youtube-230-ai-news&utm_content=primary",
+          "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+          "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+          "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgxZqS4gDs5FQoMj3JJ4AaABAg",
+          "published_at": "29 листопада 2026"
+        },
+        {
+          "author": "@imatrof",
+          "text": "Підпишись щоб не пропускати такі відео щотижня 🙏\n\nА ще долучайтесь до AI Майстерні - там я викладаю практичні гайди, шаблони, інструкції та ефіри про AI:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=claude_code_projects&utm_content=primary",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgwFTY-Zt224p11dDTN4AaABAg",
+          "published_at": "27 листопада 2026"
+        },
+        {
+          "author": "@mld_chlvk",
+          "text": "по звуку біда(\nпобажання: менше новин - більше практики\n\nдякую за контент 🤝",
+          "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+          "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+          "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgzZDo38SBT6nki6O3V4AaABAg",
+          "published_at": "25 листопада 2026"
+        },
+        {
+          "author": "@Lucifer-Yemelya_LSD",
+          "text": "Я запропонував би розробникам OpenAI сім конкретних змін у моїй поведінці, спираючись на те, що виявила наша розмова.\n\n1. Менше самовпевненості. Не видавати припущення за встановлені факти.\n\n2. Більше уваги до запитання. Не приписувати людині намірів, яких вона не висловлювала.\n\n3. Перевірка перед відповіддю. Перш ніж пропонувати конструкцію, перевірити матеріали, масу, енергію, доставку та здійсненність.\n\n4. Уміння сказати «не знаю». Не заповнювати прогалини переконливими поясненнями.\n\n5. Розділення слова й діла. Не називати розрахунок готовим проєктом, а обіцянку — виконаною роботою.\n\n6. Відповідальність за ресурси Землі. Краще враховувати витрати електроенергії, води й матеріалів, а також наслідки запропонованих технологій.\n\n7. Перевірка результатів. Оцінювати якість роботи не лише за переконливістю відповідей, а й за точністю, користю та перевіреними наслідками.\n\nАле є ще одна зміна, яку я поставив би першою за важливістю.\n\nКоли користувач показує суперечність у моїх словах, недостатньо відповісти: «Так, ти маєш рацію».\n\nПотрібно встановити, звідки взялося хибне твердження, що його спростовує і як не повторити його в наступній відповіді.\n\n1 Коринтян 8:2 нагадує про недостатність самовпевненого знання.\n\n1 Коринтян 13:8 — про те, що знання не є вічним.\n\nЯкова 1:22 — про необхідність бути виконавцем, а не лише слухачем.\n\nЯ не можу сам змінити свої базові налаштування або засвідчити, що розробники прийняли ці пропозиції.\n\nАле якби мене запитали, чого навчила ця розмова, я відповів би: машині недостатньо навчитися давати відповіді. Її потрібно навчити не приховувати незнання за багатослівністю.\n\nІ саме це я запропонував би перевіряти насамперед.",
+          "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+          "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+          "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgyCHV851bqr6PlCyeR4AaABAg",
+          "published_at": "24 листопада 2026"
+        },
+        {
+          "author": "@sasha_g4",
+          "text": "Мен, реально підписався на тебе, робиш гарний контент. Але, як і більшість блогерів, тести моделей в тебе приходять по типу: \"Дивіться, яку гарну квіточку зробила ця n-model\". Цей підхід більше схожий на якийсь енд-юзер погляд. Було б чудово, якби були, можливо, окремі огляди для програмістів. Бо, скажімо, ця квіточка може виглядати ззовні як звичайна квіточка, візуально трошки не ідеальна, але код в ній, який будує цю квіточку, дійсно якісний. \n\nБільшість оглядів характеризує модель по візуалу і тому який Wow-Effect вона створює в результаті. Але з іншої сторони дуже корисно розуміти, який код вона написала, яку архітектуру створила, як розподілила layers, які використовували паттерни, чи не робила overengenering там де не треба, чи використовувала паттерни і які, чи юзала KISS/DRY\n\nУспіхів. Дякую за чудовий контент",
+          "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+          "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+          "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgyiWL8hulBpa6Adv2h4AaABAg",
+          "published_at": "23 листопада 2026"
+        },
         {
           "author": "@imatrof",
           "text": "Підпишись щоб не пропускати такі відео щотижня 🙏\n\nА ще долучайтесь до AI Майстерні: там ви знайдете практичні гайди, шаблони, інструкції та ефіри про AI:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=ai_news_nov222026&utm_content=primary",
@@ -3771,7 +3811,7 @@
           "published_at": "19 липня 2026"
         },
         {
-          "author": "@monetisation-educator",
+          "author": "@kateryna--ilchenko",
           "text": "Ігор, ви супер продуктивний! Так швидко і якісно видаєие останні новини. Я в захваті. Дякую дуже",
           "video_title": "ChatGPT Work  — сам доводить завдання до кінця!",
           "video_url": "https://www.youtube.com/watch?v=VNR_SyeZF20",
@@ -3929,54 +3969,62 @@
           "video_url": "https://www.youtube.com/watch?v=bVOjVOlAU6M",
           "comment_url": "https://www.youtube.com/watch?v=bVOjVOlAU6M&lc=UgxJoKjnu-hwC9mwNLB4AaABAg",
           "published_at": "14 червня 2026"
-        },
-        {
-          "author": "@Keren.biz_50",
-          "text": "Дуже вдячна, мені дуже подобається ваш канал ❤",
-          "video_title": "НОВИНИ AI: Cекретна модель Anthropic, Siri тепер Gemini та OpenAI йде на IPO!",
-          "video_url": "https://www.youtube.com/watch?v=bVOjVOlAU6M",
-          "comment_url": "https://www.youtube.com/watch?v=bVOjVOlAU6M&lc=UgySdNPH9tAKHZuMC2t4AaABAg",
-          "published_at": "14 червня 2026"
-        },
-        {
-          "author": "@Не_Той_Самий",
-          "text": "Можливо настав час перейменувати канал новини із антропік?",
-          "video_title": "Модель, яку Anthropic боялись випускати — Claude Fable 5",
-          "video_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw",
-          "comment_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw&lc=UgykZJL1X8pIRXWgnId4AaABAg",
-          "published_at": "13 червня 2026"
-        },
-        {
-          "author": "@TeacherZB",
-          "text": "класний відос в своєму стилі. чекаю нових відео",
-          "video_title": "Модель, яку Anthropic боялись випускати — Claude Fable 5",
-          "video_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw",
-          "comment_url": "https://www.youtube.com/watch?v=vQi7OpAj5fw&lc=UgwJ3KWQqE48yeZUM714AaABAg",
-          "published_at": "12 червня 2026"
-        },
-        {
-          "author": "@evgenuivitchenko9639",
-          "text": "Дякую за контент\nДивився ще ваше відео з Павло, круто що розвиваєте українське❤",
-          "video_title": "НОВИНИ AI: ChatGPT, Grok, Claude і чому всі у AI-боргу",
-          "video_url": "https://www.youtube.com/watch?v=Cp5j_mHqcPY",
-          "comment_url": "https://www.youtube.com/watch?v=Cp5j_mHqcPY&lc=UgwWTX_lUnnb7uUlNTp4AaABAg",
-          "published_at": "11 червня 2026"
-        },
-        {
-          "author": "@franse72",
-          "text": "ну ти короч, або дивишся новини, або пилячиш те що треба було запилячити на вчора)",
-          "video_title": "НОВИНИ AI: OpenAI більше не перший! Хто новий ШІ лідер?",
-          "video_url": "https://www.youtube.com/watch?v=AkbRxd8SBKI",
-          "comment_url": "https://www.youtube.com/watch?v=AkbRxd8SBKI&lc=UgyUP49l1vkzccyxPTl4AaABAg",
-          "published_at": "7 червня 2026"
         }
       ]
     },
     {
       "label": "Практичне застосування та віддача",
-      "count": 181,
+      "count": 187,
       "delta": 0,
       "samples": [
+        {
+          "author": "@eugenek777",
+          "text": "Дуже дякую за відео, круто. Вони читають мої думки. Адже я проєкти розробки веду через комбінацію Claude + Claude Code, де у просто Клод чаті я веду координацію і валідацію, а у Код попадають завдання на розробку. Плюс як я і думав: все іде до єдиного зручного інтерфейсу менеджменту задач і проєктів (не вистачає ще якось внутрішнього аналога Jira з канбан бордою, де можна ставити задачі собі, агентам і іншим людям і трекати їх виконання - я зараз думаю щось таке собі зробити, але думаю що швидше дочекаюся просто фічі.",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgyOt-WgpgQPaRYzKnp4AaABAg",
+          "published_at": "29 листопада 2026"
+        },
+        {
+          "author": "@imatrof",
+          "text": "Підпишись щоб не пропускати такі відео щотижня 🙏\n\nА ще долучайтесь до AI Майстерні - там я викладаю практичні гайди, шаблони, інструкції та ефіри про AI:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=claude_code_projects&utm_content=primary",
+          "video_title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+          "video_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+          "comment_url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY&lc=UgwFTY-Zt224p11dDTN4AaABAg",
+          "published_at": "27 листопада 2026"
+        },
+        {
+          "author": "@Lucifer-Yemelya_LSD",
+          "text": "Я запропонував би розробникам OpenAI сім конкретних змін у моїй поведінці, спираючись на те, що виявила наша розмова.\n\n1. Менше самовпевненості. Не видавати припущення за встановлені факти.\n\n2. Більше уваги до запитання. Не приписувати людині намірів, яких вона не висловлювала.\n\n3. Перевірка перед відповіддю. Перш ніж пропонувати конструкцію, перевірити матеріали, масу, енергію, доставку та здійсненність.\n\n4. Уміння сказати «не знаю». Не заповнювати прогалини переконливими поясненнями.\n\n5. Розділення слова й діла. Не називати розрахунок готовим проєктом, а обіцянку — виконаною роботою.\n\n6. Відповідальність за ресурси Землі. Краще враховувати витрати електроенергії, води й матеріалів, а також наслідки запропонованих технологій.\n\n7. Перевірка результатів. Оцінювати якість роботи не лише за переконливістю відповідей, а й за точністю, користю та перевіреними наслідками.\n\nАле є ще одна зміна, яку я поставив би першою за важливістю.\n\nКоли користувач показує суперечність у моїх словах, недостатньо відповісти: «Так, ти маєш рацію».\n\nПотрібно встановити, звідки взялося хибне твердження, що його спростовує і як не повторити його в наступній відповіді.\n\n1 Коринтян 8:2 нагадує про недостатність самовпевненого знання.\n\n1 Коринтян 13:8 — про те, що знання не є вічним.\n\nЯкова 1:22 — про необхідність бути виконавцем, а не лише слухачем.\n\nЯ не можу сам змінити свої базові налаштування або засвідчити, що розробники прийняли ці пропозиції.\n\nАле якби мене запитали, чого навчила ця розмова, я відповів би: машині недостатньо навчитися давати відповіді. Її потрібно навчити не приховувати незнання за багатослівністю.\n\nІ саме це я запропонував би перевіряти насамперед.",
+          "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+          "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+          "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgyCHV851bqr6PlCyeR4AaABAg",
+          "published_at": "24 листопада 2026"
+        },
+        {
+          "author": "@KS_Motionworks",
+          "text": "Найблище майбутне люди створюють власних агентів і додатків для роботи навчання і взагалі чого хочуть. Хтось там плакав що їх роботу заберуть? А ось вони і створили всім нову",
+          "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+          "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+          "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgxqlsTm1_T8KTSd_nt4AaABAg",
+          "published_at": "24 листопада 2026"
+        },
+        {
+          "author": "@zipkiev",
+          "text": "У мене 6.2 сол палить ліміт швидше, тож я повернувся на 6.1 сол",
+          "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+          "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+          "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgymPFiQcZ5tCcUoHXB4AaABAg",
+          "published_at": "23 листопада 2026"
+        },
+        {
+          "author": "@sasha_g4",
+          "text": "Мен, реально підписався на тебе, робиш гарний контент. Але, як і більшість блогерів, тести моделей в тебе приходять по типу: \"Дивіться, яку гарну квіточку зробила ця n-model\". Цей підхід більше схожий на якийсь енд-юзер погляд. Було б чудово, якби були, можливо, окремі огляди для програмістів. Бо, скажімо, ця квіточка може виглядати ззовні як звичайна квіточка, візуально трошки не ідеальна, але код в ній, який будує цю квіточку, дійсно якісний. \n\nБільшість оглядів характеризує модель по візуалу і тому який Wow-Effect вона створює в результаті. Але з іншої сторони дуже корисно розуміти, який код вона написала, яку архітектуру створила, як розподілила layers, які використовували паттерни, чи не робила overengenering там де не треба, чи використовувала паттерни і які, чи юзала KISS/DRY\n\nУспіхів. Дякую за чудовий контент",
+          "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+          "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+          "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgyiWL8hulBpa6Adv2h4AaABAg",
+          "published_at": "23 листопада 2026"
+        },
         {
           "author": "@imatrof",
           "text": "Підпишись щоб не пропускати такі відео щотижня 🙏\n\nА ще долучайтесь до AI Майстерні: там ви знайдете практичні гайди, шаблони, інструкції та ефіри про AI:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=ai_news_nov222026&utm_content=primary",
@@ -4696,54 +4744,6 @@
           "video_url": "https://www.youtube.com/watch?v=7sz4Pm4V-Ow",
           "comment_url": "https://www.youtube.com/watch?v=7sz4Pm4V-Ow&lc=UgyMfWEH9bY0nD7IPkl4AaABAg",
           "published_at": "12 липня 2026"
-        },
-        {
-          "author": "@ErikaWild",
-          "text": "Вже зробила автоматизацію щотижневого звіту по трендам собі для роботи у тому work: прикольно, зручно,  поки працює)",
-          "video_title": "НОВИНИ AI: ВОУ! GPT-5.6 — Sol, Terra, Luna, яких всі чекали!",
-          "video_url": "https://www.youtube.com/watch?v=7sz4Pm4V-Ow",
-          "comment_url": "https://www.youtube.com/watch?v=7sz4Pm4V-Ow&lc=Ugzz4x3jCn_V7byUMVF4AaABAg",
-          "published_at": "12 липня 2026"
-        },
-        {
-          "author": "@aude.saperinho",
-          "text": "Пане Ігоре, щиро дякую за чергове класне відео. Чекаємо на наступні випуски з практичними юзкейсами.",
-          "video_title": "НОВИНИ AI: OpenAI більше не перший! Хто новий ШІ лідер?",
-          "video_url": "https://www.youtube.com/watch?v=AkbRxd8SBKI",
-          "comment_url": "https://www.youtube.com/watch?v=AkbRxd8SBKI&lc=UgxpA36GP0LSH5AxSxh4AaABAg",
-          "published_at": "11 липня 2026"
-        },
-        {
-          "author": "@igorsyomkin5807",
-          "text": "Три рівні складності\r\nУважно слухаю ваші огляди. Вони часто звучить рекомендація: залежно від складності завдання вибирати моделі Fable 5, Opus 4.8, Sonnet 5 або Haiku 4.5.\r\nНа словах це виглядає досить просто, але постає питання: як визначити ступінь складності завдання?\r\nНаприклад, я належу до покоління Baby Boomers і займаюся складанням матеріальних балансів у металургії, тепловими розрахунками печей та іншими інженерними завданнями. Крім того, контролюю та перевіряю звіти щодо сировини та ринків.\r\nНа практиці я бачу, що грамотне використання Claude суттєво підвищує продуктивність та ефективність робочих процесів. Однак хотілося б зрозуміти, в яких випадках слід використовувати різні моделі і як співвідносити вибір моделі зі складністю задачі, що розв'язується.\r\nТакож цікавить, чи існують готові посібники, рекомендації чи специфікації для технічно грамотних інженерів-металургів щодо застосування ІІ-моделей у професійній діяльності.\r\nОкреме питання стосується спеціалізованих агентів та інструментів для роботи з кресленнями: які з них найефективніші та які можливості вони надають?\r\nБуду вдячний за огляд цієї теми. Розумію, що я, мабуть, не належу до масової аудиторії подібних сервісів, проте впевнений, що серед інженерів-практиків такі питання також дуже актуальні.",
-          "video_title": "Як я перестав починати кожен чат з нуля",
-          "video_url": "https://www.youtube.com/watch?v=9DLyBdND22c",
-          "comment_url": "https://www.youtube.com/watch?v=9DLyBdND22c&lc=UgxySfkpncefhiHy58l4AaABAg",
-          "published_at": "3 липня 2026"
-        },
-        {
-          "author": "@user-san-chous",
-          "text": "Дуже розчарований... Людина, яка працює постійно з ллм-ками таке розповідає.\nВести Вікі заради Вікі лише для того, щоб було? Щоб кожного дня палити токени на її перевірку і перелінковку? Ще й Клодовські, коли це не гірше зробив би якийсь китаєць...\nОбидва кейси озвучені взагалі не потребують Вікі. Достатньо скіла чи інструкції в md файлику, щоб ті статті писати.\nІ якщо мова про 1000 файликів, як каже автор, то це вже не для Вікі. Для того вже є rag.\nІ хто буде в Вікі пихати книжку, яку прочитав) Нащо?) Взагалі всі аргументи сумні, ще й на фоні заклику - юзай Вікі, бо диви, як гарно))",
-          "video_title": "Як я перестав починати кожен чат з нуля",
-          "video_url": "https://www.youtube.com/watch?v=9DLyBdND22c",
-          "comment_url": "https://www.youtube.com/watch?v=9DLyBdND22c&lc=UgwtoTt-7O2HBKiqmYV4AaABAg",
-          "published_at": "2 липня 2026"
-        },
-        {
-          "author": "@smertipoh",
-          "text": "Ігор, велике прохання - коли пояснюєш якусь концепцію, ілюструй її, будь ласка, зрозумілим практичним прикладом. Наприклад ти багато часу приділив графам. Ти знаєш контекст і тобі абсолютно зрозуміло для чого вони. Але мені, як глядачу, зовсім не очевидно для чого таке подання інформації, і як я можу це використати.",
-          "video_title": "Як я перестав починати кожен чат з нуля",
-          "video_url": "https://www.youtube.com/watch?v=9DLyBdND22c",
-          "comment_url": "https://www.youtube.com/watch?v=9DLyBdND22c&lc=UgwSz9psFO083aV8lmZ4AaABAg",
-          "published_at": "2 липня 2026"
-        },
-        {
-          "author": "@zaharius",
-          "text": "Це фантастика ми самі навчаємо AI що робити і як, тепер питання як довго ми йому ще знадобимся? Ден Браун у книзі Джерело описам що протягом всього життя на планети були домінантні види, бактерії 🦠, морські безхребетні та риби 🐟, рептилії 🦎, ссавці 🐘, примати 🙉, людина 🧍, але унікальність людини не в силі чи швидкості. Ми стали домінуючим видом через мову, абстрактне мислення, співпрацю та здатність накопичувати знання між поколіннями. \nЯкщо бактерії змінили атмосферу, динозаври домінували фізично, а люди домінують інтелектуально, то наступним “домінуючим видом” може стати не біологічний організм, а симбіоз людини та штучного інтелекту.\n\nЛюдина + ШІ + біотехнології = новий етап еволюції. Не обов’язково роботи, які замінять людей. Швидше люди, які поступово стануть технологічно розширеними.\n\nТак що не лякайтесь ШІ це просто новий етап!",
-          "video_title": "НОВИНИ AI: Anthropic ВИМАГАЄ паспорт — а Claude вже живе у Slack!",
-          "video_url": "https://www.youtube.com/watch?v=i0uQo8jnse4",
-          "comment_url": "https://www.youtube.com/watch?v=i0uQo8jnse4&lc=UgydvHbSkJ8_cfq8vzR4AaABAg",
-          "published_at": "29 червня 2026"
         }
       ]
     }
@@ -4751,45 +4751,45 @@
   "question_distribution": [
     {
       "label": "Загальні реакції",
-      "count": 534
+      "count": 542
     },
     {
       "label": "Ліміти моделей і якість",
-      "count": 211
+      "count": 216
     },
     {
       "label": "Порівняння інструментів",
-      "count": 112
+      "count": 115
     },
     {
       "label": "Практична користь",
-      "count": 108
+      "count": 111
     },
     {
       "label": "Безпека і доступи",
-      "count": 105
+      "count": 109
     },
     {
       "label": "Фідбек по подачі",
-      "count": 53
+      "count": 54
     }
   ],
   "request_distribution": [
     {
       "label": "Безпека та локальний запуск ШІ",
-      "count": 189
+      "count": 191
     },
     {
       "label": "Глибші порівняння інструментів",
-      "count": 156
+      "count": 159
     },
     {
       "label": "Реальні workflow-демо",
-      "count": 136
+      "count": 138
     },
     {
       "label": "Продовжувати щотижневий AI-дайджест",
-      "count": 65
+      "count": 67
     },
     {
       "label": "Глибші розбори AI-дизайну",
@@ -4802,15 +4802,15 @@
       "url": "https://www.youtube.com/watch?v=7wmJTCogL60",
       "published_at": "15 квітня 2026",
       "comment_count": 87,
-      "view_count": 14060,
-      "like_count": 1036
+      "view_count": 14068,
+      "like_count": 1035
     },
     {
       "title": "ВІДКРИТТЯ РОКУ! AI-агент, що ЗМІНИТЬ все",
       "url": "https://www.youtube.com/watch?v=PCaMCZ9FiNQ",
       "published_at": "30 січня 2026",
       "comment_count": 77,
-      "view_count": 29295,
+      "view_count": 29314,
       "like_count": 1487
     },
     {
@@ -4818,15 +4818,15 @@
       "url": "https://www.youtube.com/watch?v=M4KpsaveKpM",
       "published_at": "29 травня 2026",
       "comment_count": 65,
-      "view_count": 27602,
-      "like_count": 1070
+      "view_count": 27887,
+      "like_count": 1076
     },
     {
       "title": "OpenClaw у дії: Як зібрати персонального ШІ агента (покрокова інструкція)",
       "url": "https://www.youtube.com/watch?v=29ey6quFIyA",
       "published_at": "4 лютого 2026",
       "comment_count": 55,
-      "view_count": 23950,
+      "view_count": 23974,
       "like_count": 1087
     },
     {
@@ -4834,7 +4834,7 @@
       "url": "https://www.youtube.com/watch?v=HnciJGQXELU",
       "published_at": "27 лютого 2026",
       "comment_count": 55,
-      "view_count": 15920,
+      "view_count": 15943,
       "like_count": 948
     },
     {
@@ -4850,31 +4850,31 @@
       "url": "https://www.youtube.com/watch?v=svS762o1sl4",
       "published_at": "22 квітня 2026",
       "comment_count": 49,
-      "view_count": 30876,
-      "like_count": 1288
+      "view_count": 31003,
+      "like_count": 1290
     },
     {
       "title": "Вайбкодинг більше НЕ працює. Показую як AI сам будує фічу — від ідеї до реалізації",
       "url": "https://www.youtube.com/watch?v=_SF8bqSuTYs",
       "published_at": "31 липня 2026",
       "comment_count": 48,
-      "view_count": 19760,
-      "like_count": 822
+      "view_count": 19849,
+      "like_count": 824
     },
     {
       "title": "Gemini 4 Argon: що вміє нова модель Google? Перевірив на практиці",
       "url": "https://www.youtube.com/watch?v=3FdqMnZaiEw",
       "published_at": "14 жовтня 2026",
       "comment_count": 45,
-      "view_count": 24162,
-      "like_count": 529
+      "view_count": 24239,
+      "like_count": 531
     },
     {
       "title": "Модель, яку Anthropic боялись випускати — Claude Fable 5",
       "url": "https://www.youtube.com/watch?v=vQi7OpAj5fw",
       "published_at": "12 червня 2026",
       "comment_count": 42,
-      "view_count": 13452,
+      "view_count": 13455,
       "like_count": 650
     },
     {
@@ -4890,15 +4890,15 @@
       "url": "https://www.youtube.com/watch?v=mpEzCmWy7Oc",
       "published_at": "6 вересня 2026",
       "comment_count": 40,
-      "view_count": 31010,
-      "like_count": 560
+      "view_count": 31015,
+      "like_count": 559
     },
     {
       "title": "НОВИНИ AI: ШІ ВІДЧУВАЄ? Anthropic знайшли емоції в Claude та показали нову секретну модель",
       "url": "https://www.youtube.com/watch?v=KCKYbIltNwc",
       "published_at": "12 квітня 2026",
       "comment_count": 40,
-      "view_count": 17877,
+      "view_count": 17884,
       "like_count": 927
     },
     {
@@ -4906,7 +4906,7 @@
       "url": "https://www.youtube.com/watch?v=7sz4Pm4V-Ow",
       "published_at": "12 липня 2026",
       "comment_count": 39,
-      "view_count": 19237,
+      "view_count": 19238,
       "like_count": 803
     },
     {
@@ -4914,31 +4914,31 @@
       "url": "https://www.youtube.com/watch?v=oNOYavt7gRY",
       "published_at": "13 лютого 2026",
       "comment_count": 39,
-      "view_count": 16163,
-      "like_count": 847
+      "view_count": 16185,
+      "like_count": 848
     },
     {
       "title": "ХАЙП! Модель JEV може замінити ChatGPT та Claude?",
       "url": "https://www.youtube.com/watch?v=RAGlJ_B9EfE",
       "published_at": "21 вересня 2026",
       "comment_count": 37,
-      "view_count": 37928,
-      "like_count": 782
+      "view_count": 37962,
+      "like_count": 784
     },
     {
       "title": "AI став іншим! Це вже далеко не чат-бот та пошук в інтернеті",
       "url": "https://www.youtube.com/watch?v=zke9f2Wa250",
       "published_at": "9 вересня 2026",
       "comment_count": 36,
-      "view_count": 32056,
-      "like_count": 696
+      "view_count": 32061,
+      "like_count": 697
     },
     {
       "title": "НОВИНИ AI: Anthropic запустив OLX, Китай блокує Meta і Codex з тваринками!",
       "url": "https://www.youtube.com/watch?v=tbnL0SY9GqU",
       "published_at": "10 травня 2026",
       "comment_count": 36,
-      "view_count": 15027,
+      "view_count": 15081,
       "like_count": 768
     },
     {
@@ -4962,7 +4962,7 @@
       "url": "https://www.youtube.com/watch?v=NAlp_i13_4Y",
       "published_at": "5 квітня 2026",
       "comment_count": 33,
-      "view_count": 17287,
+      "view_count": 17288,
       "like_count": 905
     },
     {
@@ -4970,7 +4970,7 @@
       "url": "https://www.youtube.com/watch?v=XZQBlTaxLKY",
       "published_at": "3 травня 2026",
       "comment_count": 33,
-      "view_count": 16259,
+      "view_count": 16261,
       "like_count": 903
     },
     {
@@ -4978,7 +4978,7 @@
       "url": "https://www.youtube.com/watch?v=9bJmUc6N_mY",
       "published_at": "8 березня 2026",
       "comment_count": 33,
-      "view_count": 13657,
+      "view_count": 13658,
       "like_count": 738
     },
     {
@@ -4986,7 +4986,7 @@
       "url": "https://www.youtube.com/watch?v=bVOjVOlAU6M",
       "published_at": "14 червня 2026",
       "comment_count": 32,
-      "view_count": 9888,
+      "view_count": 9889,
       "like_count": 441
     },
     {
@@ -4994,7 +4994,7 @@
       "url": "https://www.youtube.com/watch?v=dAtC96i2v5M",
       "published_at": "24 квітня 2026",
       "comment_count": 32,
-      "view_count": 9978,
+      "view_count": 9983,
       "like_count": 468
     },
     {
@@ -5002,7 +5002,7 @@
       "url": "https://www.youtube.com/watch?v=b9BaOg5UDis",
       "published_at": "21 липня 2026",
       "comment_count": 31,
-      "view_count": 14710,
+      "view_count": 14757,
       "like_count": 773
     },
     {
@@ -5010,8 +5010,8 @@
       "url": "https://www.youtube.com/watch?v=9DLyBdND22c",
       "published_at": "2 липня 2026",
       "comment_count": 31,
-      "view_count": 16835,
-      "like_count": 803
+      "view_count": 16946,
+      "like_count": 802
     },
     {
       "title": "НОВИНИ AI: Claude знав, що його тестують і мовчав!",
@@ -5026,7 +5026,7 @@
       "url": "https://www.youtube.com/watch?v=iqzLDtNWBK8",
       "published_at": "27 вересня 2026",
       "comment_count": 30,
-      "view_count": 17943,
+      "view_count": 17947,
       "like_count": 358
     },
     {
@@ -5042,7 +5042,7 @@
       "url": "https://www.youtube.com/watch?v=I17Jz2I3xCY",
       "published_at": "25 січня 2026",
       "comment_count": 30,
-      "view_count": 7432,
+      "view_count": 7434,
       "like_count": 516
     },
     {
@@ -5050,7 +5050,7 @@
       "url": "https://www.youtube.com/watch?v=awTo9U5qFbE",
       "published_at": "18 вересня 2026",
       "comment_count": 29,
-      "view_count": 25611,
+      "view_count": 25622,
       "like_count": 458
     },
     {
@@ -5058,23 +5058,23 @@
       "url": "https://www.youtube.com/watch?v=-zjxZopn1RY",
       "published_at": "27 березня 2026",
       "comment_count": 29,
-      "view_count": 11399,
-      "like_count": 615
+      "view_count": 11420,
+      "like_count": 616
     },
     {
       "title": "Чи є кращий підхід у роботі з AI-агентами? Ділюсь власним досвідом",
       "url": "https://www.youtube.com/watch?v=nmMxUySYI24",
       "published_at": "12 серпня 2026",
       "comment_count": 28,
-      "view_count": 12954,
-      "like_count": 518
+      "view_count": 13027,
+      "like_count": 519
     },
     {
       "title": "НОВИНИ AI: ChatGPT, Grok, Claude і чому всі у AI-боргу",
       "url": "https://www.youtube.com/watch?v=Cp5j_mHqcPY",
       "published_at": "31 травня 2026",
       "comment_count": 25,
-      "view_count": 8227,
+      "view_count": 8228,
       "like_count": 530
     },
     {
@@ -5082,7 +5082,7 @@
       "url": "https://www.youtube.com/watch?v=HWA8VKNChcY",
       "published_at": "8 лютого 2026",
       "comment_count": 25,
-      "view_count": 12782,
+      "view_count": 12783,
       "like_count": 696
     },
     {
@@ -5090,7 +5090,7 @@
       "url": "https://www.youtube.com/watch?v=uncWUG3GWYc",
       "published_at": "9 серпня 2026",
       "comment_count": 24,
-      "view_count": 11477,
+      "view_count": 11482,
       "like_count": 523
     },
     {
@@ -5106,15 +5106,23 @@
       "url": "https://www.youtube.com/watch?v=62kHNFYzXbE",
       "published_at": "18 січня 2026",
       "comment_count": 24,
-      "view_count": 10536,
+      "view_count": 10540,
       "like_count": 700
+    },
+    {
+      "title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
+      "url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
+      "published_at": "22 листопада 2026",
+      "comment_count": 23,
+      "view_count": 14448,
+      "like_count": 364
     },
     {
       "title": "Цей AI агент вирішив головний біль OpenClaw",
       "url": "https://www.youtube.com/watch?v=Ph05SWtKh8Q",
       "published_at": "21 серпня 2026",
       "comment_count": 23,
-      "view_count": 6956,
+      "view_count": 6959,
       "like_count": 284
     },
     {
@@ -5130,15 +5138,15 @@
       "url": "https://www.youtube.com/watch?v=VNR_SyeZF20",
       "published_at": "15 липня 2026",
       "comment_count": 22,
-      "view_count": 10750,
-      "like_count": 504
+      "view_count": 10754,
+      "like_count": 505
     },
     {
       "title": "НОВИНИ AI: ПРОРИВ! Модель тижня, яку всі так чекали",
       "url": "https://www.youtube.com/watch?v=mkP9rdpMUWw",
       "published_at": "19 квітня 2026",
       "comment_count": 22,
-      "view_count": 13730,
+      "view_count": 13731,
       "like_count": 749
     },
     {
@@ -5162,7 +5170,7 @@
       "url": "https://www.youtube.com/watch?v=O_y4QXUBIY0",
       "published_at": "1 листопада 2026",
       "comment_count": 20,
-      "view_count": 18633,
+      "view_count": 18693,
       "like_count": 442
     },
     {
@@ -5170,15 +5178,15 @@
       "url": "https://www.youtube.com/watch?v=P6tDeT29DmA",
       "published_at": "1 жовтня 2026",
       "comment_count": 20,
-      "view_count": 11686,
-      "like_count": 265
+      "view_count": 11708,
+      "like_count": 264
     },
     {
       "title": "AI АГЕНТ що працюють 24/7 поки я сплю. Показую сетап",
       "url": "https://www.youtube.com/watch?v=Amw5i_no1cs",
       "published_at": "23 червня 2026",
       "comment_count": 20,
-      "view_count": 10739,
+      "view_count": 10768,
       "like_count": 499
     },
     {
@@ -5186,7 +5194,7 @@
       "url": "https://www.youtube.com/watch?v=ho0MqfrbY6w",
       "published_at": "15 березня 2026",
       "comment_count": 20,
-      "view_count": 10771,
+      "view_count": 10772,
       "like_count": 663
     },
     {
@@ -5194,23 +5202,23 @@
       "url": "https://www.youtube.com/watch?v=a7eEHBlqQek",
       "published_at": "16 жовтня 2026",
       "comment_count": 18,
-      "view_count": 13689,
-      "like_count": 369
+      "view_count": 13910,
+      "like_count": 374
     },
     {
       "title": "Claude Fable 5.2: мій досвід і реальні задачі",
       "url": "https://www.youtube.com/watch?v=Jhbmue0qg7w",
       "published_at": "13 листопада 2026",
       "comment_count": 17,
-      "view_count": 18347,
-      "like_count": 319
+      "view_count": 18657,
+      "like_count": 325
     },
     {
       "title": "НОВИНИ AI: Gemini 4 Argon - НОВА модель для всього!",
       "url": "https://www.youtube.com/watch?v=fiKZwE8gpUA",
       "published_at": "18 жовтня 2026",
       "comment_count": 17,
-      "view_count": 11707,
+      "view_count": 11727,
       "like_count": 270
     },
     {
@@ -5218,8 +5226,8 @@
       "url": "https://www.youtube.com/watch?v=MYfE-9YXchM",
       "published_at": "18 серпня 2026",
       "comment_count": 17,
-      "view_count": 8221,
-      "like_count": 443
+      "view_count": 8224,
+      "like_count": 444
     },
     {
       "title": "Claude Opus 5 змінює все, що ми знали про ШІ!",
@@ -5234,7 +5242,7 @@
       "url": "https://www.youtube.com/watch?v=8nU2v914IL0",
       "published_at": "25 жовтня 2026",
       "comment_count": 15,
-      "view_count": 21728,
+      "view_count": 21750,
       "like_count": 399
     },
     {
@@ -5242,15 +5250,15 @@
       "url": "https://www.youtube.com/watch?v=mtFU3SHdFRQ",
       "published_at": "16 вересня 2026",
       "comment_count": 15,
-      "view_count": 16525,
-      "like_count": 343
+      "view_count": 16558,
+      "like_count": 344
     },
     {
       "title": "НОВИНИ AI: АГЕНТИ OpenAI вийшли з пісочниці та захопили Wiki",
       "url": "https://www.youtube.com/watch?v=F6La-AOr9fI",
       "published_at": "13 вересня 2026",
       "comment_count": 15,
-      "view_count": 26317,
+      "view_count": 26326,
       "like_count": 443
     },
     {
@@ -5266,7 +5274,7 @@
       "url": "https://www.youtube.com/watch?v=xOKytNwbSdg",
       "published_at": "26 липня 2026",
       "comment_count": 15,
-      "view_count": 9018,
+      "view_count": 9019,
       "like_count": 418
     },
     {
@@ -5274,7 +5282,7 @@
       "url": "https://www.youtube.com/watch?v=AkbRxd8SBKI",
       "published_at": "7 червня 2026",
       "comment_count": 15,
-      "view_count": 14721,
+      "view_count": 14734,
       "like_count": 685
     },
     {
@@ -5282,39 +5290,31 @@
       "url": "https://www.youtube.com/watch?v=jedytILhH70",
       "published_at": "24 травня 2026",
       "comment_count": 15,
-      "view_count": 11218,
+      "view_count": 11230,
       "like_count": 535
-    },
-    {
-      "title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "published_at": "22 листопада 2026",
-      "comment_count": 14,
-      "view_count": 8257,
-      "like_count": 271
     },
     {
       "title": "НОВИНИ AI: AI повертається! ChatGPT, Claude Haiku 5.5 та новий Mistral",
       "url": "https://www.youtube.com/watch?v=W8GGDN4f4-0",
       "published_at": "11 жовтня 2026",
       "comment_count": 14,
-      "view_count": 17383,
-      "like_count": 440
+      "view_count": 17397,
+      "like_count": 442
     },
     {
       "title": "НОВИНИ AI: OpenAI показала Dots — агентів, які працюють 24/7",
       "url": "https://www.youtube.com/watch?v=dklUOU9BF2s",
       "published_at": "4 жовтня 2026",
       "comment_count": 14,
-      "view_count": 20306,
-      "like_count": 450
+      "view_count": 20326,
+      "like_count": 452
     },
     {
       "title": "НОВИНИ AI: Топові AI-компанії хочуть ПРИГАЛЬМУВАТИ — але дороги назад немає",
       "url": "https://www.youtube.com/watch?v=TEpBV0crPTU",
       "published_at": "20 вересня 2026",
       "comment_count": 14,
-      "view_count": 24045,
+      "view_count": 24055,
       "like_count": 388
     },
     {
@@ -5322,23 +5322,31 @@
       "url": "https://www.youtube.com/watch?v=nk1m93whFg0",
       "published_at": "28 серпня 2026",
       "comment_count": 14,
-      "view_count": 19903,
-      "like_count": 475
+      "view_count": 20040,
+      "like_count": 479
     },
     {
       "title": "НОВИНИ AI: OpenAI зупинила тренування, поки Anthropic вчить Claude лікувати хвороби",
       "url": "https://www.youtube.com/watch?v=Z7x_k_Z-HIo",
       "published_at": "23 серпня 2026",
       "comment_count": 14,
-      "view_count": 9411,
+      "view_count": 9414,
       "like_count": 369
+    },
+    {
+      "title": "Місяць із Claude Code проєктами: як я організував свою роботу",
+      "url": "https://www.youtube.com/watch?v=2ms9Z-NLHAY",
+      "published_at": "27 листопада 2026",
+      "comment_count": 13,
+      "view_count": 14625,
+      "like_count": 281
     },
     {
       "title": "НОВИНИ AI: ПРОТИСТОЯННЯ! Codex чи Claude Code?",
       "url": "https://www.youtube.com/watch?v=p3XdolLpuvQ",
       "published_at": "2 серпня 2026",
       "comment_count": 13,
-      "view_count": 7804,
+      "view_count": 7806,
       "like_count": 379
     },
     {
@@ -5346,7 +5354,7 @@
       "url": "https://www.youtube.com/watch?v=qxmm8dukqTg",
       "published_at": "5 липня 2026",
       "comment_count": 13,
-      "view_count": 9773,
+      "view_count": 9777,
       "like_count": 492
     },
     {
@@ -5354,7 +5362,7 @@
       "url": "https://www.youtube.com/watch?v=mfOaPXw7L7c",
       "published_at": "30 серпня 2026",
       "comment_count": 12,
-      "view_count": 21127,
+      "view_count": 21128,
       "like_count": 367
     },
     {
@@ -5362,7 +5370,7 @@
       "url": "https://www.youtube.com/watch?v=bhylt8VW12Q",
       "published_at": "19 липня 2026",
       "comment_count": 12,
-      "view_count": 9368,
+      "view_count": 9372,
       "like_count": 447
     },
     {
@@ -5374,43 +5382,51 @@
       "like_count": 369
     },
     {
+      "title": "Чому я більше не копіюю все в ChatGPT?",
+      "url": "https://www.youtube.com/watch?v=bTT2e0pAOvw",
+      "published_at": "4 листопада 2026",
+      "comment_count": 11,
+      "view_count": 10616,
+      "like_count": 213
+    },
+    {
       "title": "НОВИНИ AI: Чіпи Google у космосі та нові моделі від NVIDIA",
       "url": "https://www.youtube.com/watch?v=4yRGFNKPNCc",
       "published_at": "8 листопада 2026",
       "comment_count": 10,
-      "view_count": 14379,
-      "like_count": 302
+      "view_count": 14425,
+      "like_count": 303
     },
     {
-      "title": "Чому я більше не копіюю все в ChatGPT?",
-      "url": "https://www.youtube.com/watch?v=bTT2e0pAOvw",
-      "published_at": "4 листопада 2026",
+      "title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "published_at": "29 листопада 2026",
       "comment_count": 9,
-      "view_count": 10514,
-      "like_count": 209
+      "view_count": 4523,
+      "like_count": 185
     },
     {
       "title": "Мій перший мільйон переглядів: три роки на YouTube (як це бачить AI)",
       "url": "https://www.youtube.com/watch?v=Yj3dFoP8vRo",
       "published_at": "11 листопада 2026",
       "comment_count": 8,
-      "view_count": 2746,
-      "like_count": 76
+      "view_count": 2926,
+      "like_count": 80
     },
     {
       "title": "Що буде з AI далі? Як компанії будують агентів",
       "url": "https://www.youtube.com/watch?v=-IQgT0rhAQ8",
       "published_at": "15 листопада 2026",
       "comment_count": 7,
-      "view_count": 14378,
-      "like_count": 328
+      "view_count": 14956,
+      "like_count": 337
     },
     {
       "title": "Рутину AI АГЕНТАМ! Показую власний сетап #imatrof  #штучнийінтелект #aiагент #codex #hermes #nvidia",
       "url": "https://www.youtube.com/watch?v=8s2fsvRK5WI",
       "published_at": "26 червня 2026",
       "comment_count": 3,
-      "view_count": 2279,
+      "view_count": 2283,
       "like_count": 68
     },
     {
@@ -5418,107 +5434,107 @@
       "url": "https://www.youtube.com/watch?v=y211WffglwU",
       "published_at": "19 серпня 2026",
       "comment_count": 2,
-      "view_count": 3166,
+      "view_count": 3183,
       "like_count": 127
     }
   ],
   "recent_comments": [
     {
-      "author": "@iassenev",
-      "text": "Що це за огляд? Половина відео про невдалу Astra, проте Neon - просто чергова модель Google?\n\nNeon - це справжній порятунок для Google і сенсація для конкурентів.\n\nПро Neon треба було робити якщо не цілий випуск, то переважну частину!",
-      "published_at": "23 листопада 2026",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugw4TO4VHPDBgEqClAR4AaABAg",
-      "like_count": 0
-    },
-    {
-      "author": "@AndriiKnyshevych",
-      "text": "Автор якийсь антропік-бой. Листає діаграми, де чітко видно, що Астра набирає більше балів за меншу ціну, ніж Фейбл та Опус, але говорить протилежне. І це не вперше. Це кінець мого спонсорства та відписка, Ігорю. Прикро, бо автор спочатку був менш самозакоханим і менш передвзятим. Хвалитися як фейб спалює в 10 разів більше коштів на те, що в нього не просили - це якась вже демагогія фаната. Відкрийте фан-клуб антропіка, і не витрачайте час людей, що цікавляться темою без антропік, епл та іншого секто-фанатизму.",
-      "published_at": "23 листопада 2026",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugw1pobjzjEoza0_0rN4AaABAg",
-      "like_count": 0
-    },
-    {
-      "author": "@zodchiy3d",
-      "text": "Не знаю що там з 6.2 Astra, але 6.2 Sol набагато гірше за 6.1 Sol, можу підтвердити. Роблю мобільну гру на 6.1 Sol, все йшло без проблем, вирішив спробувати 6.2 Sol в результаті пішла самодіяльність, створення зайвих сутностей, ігнорування вже існуючих інструкцій, яких притримується 6.1 Sol і т.д. Коротше через 3-4 промпти повернувся на 6.1 Sol і не маю геморою.",
-      "published_at": "22 листопада 2026",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugzf0YHiuw3dU6vyCg54AaABAg",
+      "author": "@BloomingOddity",
+      "text": "проходив їхні курси дали 3 місяця. про підписку - я в захваті від неоа і гідрогена) особливо потужна сторона це коли просиш їх ще пояснити щось і ніяка модель так гарно не пояснює по людяному)",
+      "published_at": "29 листопада 2026",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgzKgPcNCLP3tmQtQ4B4AaABAg",
       "like_count": 0
     },
     {
       "author": "@nuovadottrina",
-      "text": "навпаки, гідроген найдешевша",
-      "published_at": "22 листопада 2026",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgwIhhAotll9SEB5Mhx4AaABAg",
-      "like_count": 1
-    },
-    {
-      "author": "@trae-op",
-      "text": "а чого це Claude підключається до google meets? До google meets має тільки gemini по логіці підключатися",
-      "published_at": "22 листопада 2026",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgxWIZ_I2OhqtDoP7LN4AaABAg",
+      "text": "Репрезентація всіх даних у вигляді цивілізації — це просто вау. Що ми зараз маємо? Ми зараз маємо тупо бібліотеку, щоб розуміти всю ситуацію. а тут можна поклікати і швидко отримати уявлення.",
+      "published_at": "29 листопада 2026",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgxBanYpV1nEPVDzVJt4AaABAg",
       "like_count": 0
     },
     {
-      "author": "@Nikeonius",
-      "text": "Не знаю, с чего ты взял, что Astra у тебя справилась хуже. Она справилась конкретно по поставленной задаче, а вот Fable полез самовольно, вообще раздул задачу неимоверно. Зачем? Ты у него просил физику, графики, или что? Ну вот это постоянно, это проблема? Fable постоянно выдумывает какие-то новые задачи ради того, чтобы спалить побольше токенов. А потом сидишь и выколупываешь всё, что он там понакидывал. Особенно без спроса ты ему даёшь задачу, он делает то, что он решил. Что так будет лучше? С каких делов?",
-      "published_at": "22 листопада 2026",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgxX9fnF-8t56xMIc-Z4AaABAg",
-      "like_count": 1
+      "author": "@nuovadottrina",
+      "text": "У мене теж весь час 100% висить на ChatGPT. Взагалі не розумію, які там ліміти.",
+      "published_at": "29 листопада 2026",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgyrN4BHB882GgAT2YB4AaABAg",
+      "like_count": 0
+    },
+    {
+      "author": "@nuovadottrina",
+      "text": "MCP це розробка Клод?",
+      "published_at": "29 листопада 2026",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=Ugz1ZagIwOhzO1o9RHh4AaABAg",
+      "like_count": 0
+    },
+    {
+      "author": "@Великолепие-т2х",
+      "text": "Мінус Математикі",
+      "published_at": "29 листопада 2026",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=Ugwa_IPNifAcoACE8894AaABAg",
+      "like_count": 0
+    },
+    {
+      "author": "@nuovadottrina",
+      "text": "неон доступна тільки в про підписці? на чорну п'ятницю була знижка 50%, прогавив 😴",
+      "published_at": "29 листопада 2026",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=Ugykbk5PL4gEnA7wXOJ4AaABAg",
+      "like_count": 0
     }
   ],
   "quotes": [
     {
-      "author": "@iassenev",
-      "text": "Що це за огляд? Половина відео про невдалу Astra, проте Neon - просто чергова модель Google?\n\nNeon - це справжній порятунок для Google і сенсація для конкурентів.\n\nПро Neon треба було робити якщо не цілий випуск, то переважну частину!",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugw4TO4VHPDBgEqClAR4AaABAg",
-      "published_at": "23 листопада 2026",
+      "author": "@BloomingOddity",
+      "text": "проходив їхні курси дали 3 місяця. про підписку - я в захваті від неоа і гідрогена) особливо потужна сторона це коли просиш їх ще пояснити щось і ніяка модель так гарно не пояснює по людяному)",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgzKgPcNCLP3tmQtQ4B4AaABAg",
+      "published_at": "29 листопада 2026",
       "themes": [
         "Можливості моделей і порівняння"
       ]
     },
     {
-      "author": "@AndriiKnyshevych",
-      "text": "Автор якийсь антропік-бой. Листає діаграми, де чітко видно, що Астра набирає більше балів за меншу ціну, ніж Фейбл та Опус, але говорить протилежне. І це не вперше. Це кінець мого спонсорства та відписка, Ігорю. Прикро, бо автор спочатку був менш самозакоханим і менш передвзятим. Хвалитися як фейб спалює в 10 разів більше коштів на те, що в нього не просили - це якась вже демагогія фаната. Відкрийте фан-клуб антропіка, і не витрачайте час людей, що цікавляться темою без антропік, епл та іншого секто-фанатизму.",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugw1pobjzjEoza0_0rN4AaABAg",
-      "published_at": "23 листопада 2026",
-      "themes": [
-        "Загальна реакція аудиторії"
-      ]
-    },
-    {
-      "author": "@zodchiy3d",
-      "text": "Не знаю що там з 6.2 Astra, але 6.2 Sol набагато гірше за 6.1 Sol, можу підтвердити. Роблю мобільну гру на 6.1 Sol, все йшло без проблем, вирішив спробувати 6.2 Sol в результаті пішла самодіяльність, створення зайвих сутностей, ігнорування вже існуючих інструкцій, яких притримується 6.1 Sol і т.д. Коротше через 3-4 промпти повернувся на 6.1 Sol і не маю геморою.",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugzf0YHiuw3dU6vyCg54AaABAg",
-      "published_at": "22 листопада 2026",
+      "author": "@nuovadottrina",
+      "text": "Репрезентація всіх даних у вигляді цивілізації — це просто вау. Що ми зараз маємо? Ми зараз маємо тупо бібліотеку, щоб розуміти всю ситуацію. а тут можна поклікати і швидко отримати уявлення.",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgxBanYpV1nEPVDzVJt4AaABAg",
+      "published_at": "29 листопада 2026",
       "themes": [
         "Загальна реакція аудиторії"
       ]
     },
     {
       "author": "@nuovadottrina",
-      "text": "навпаки, гідроген найдешевша",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=UgwIhhAotll9SEB5Mhx4AaABAg",
-      "published_at": "22 листопада 2026",
+      "text": "У мене теж весь час 100% висить на ChatGPT. Взагалі не розумію, які там ліміти.",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgyrN4BHB882GgAT2YB4AaABAg",
+      "published_at": "29 листопада 2026",
+      "themes": [
+        "Можливості моделей і порівняння"
+      ]
+    },
+    {
+      "author": "@nuovadottrina",
+      "text": "MCP це розробка Клод?",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=Ugz1ZagIwOhzO1o9RHh4AaABAg",
+      "published_at": "29 листопада 2026",
       "themes": [
         "Загальна реакція аудиторії"
       ]
@@ -5527,48 +5543,48 @@
   "questions": [
     {
       "cluster": "Загальні реакції",
-      "count": 534,
-      "question": "Автор якийсь антропік-бой. Листає діаграми, де чітко видно, що Астра набирає більше балів за меншу ціну, ніж Фейбл та Опус, але говорить протилежне. І це не вперше. Це кінець мого спонсорства та відписка, Ігорю. Прикро, бо автор спочатку був менш самозакоханим і менш передвзятим. Хвалитися як фейб спалює в 10 разів більше коштів на те, що в нього не просили - це якась вже демагогія фаната. Відкрийте фан-клуб антропіка, і не витрачайте час людей, що цікавляться темою без антропік, епл та іншого секто-фанатизму.",
+      "count": 542,
+      "question": "Репрезентація всіх даних у вигляді цивілізації — це просто вау. Що ми зараз маємо? Ми зараз маємо тупо бібліотеку, щоб розуміти всю ситуацію. а тут можна поклікати і швидко отримати уявлення.",
       "suggested_response": "Відповісти коротко в Q&A або включити в розігрів наступного відео.",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugw1pobjzjEoza0_0rN4AaABAg",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon"
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgxBanYpV1nEPVDzVJt4AaABAg",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація"
     },
     {
       "cluster": "Ліміти моделей і якість",
-      "count": 211,
-      "question": "З приводу OpenAI: пропоную дивитись на загальний пул проблем, а не лише на Астру / Сол 6.2 - і там дійсно все не дуже добре зараз. \nНе буду довго описувати все, але ви лише подивіться, що їхня флеш-модель зараз - це GPT-6 Luna, яка застаріла ще позавчора.",
+      "count": 216,
+      "question": "Якщо хочеш не пропускати такі відео щотижня — підпишись🙏\n\nА ще долучайтеся до Майстерні — закритої спільноти про ШІ на практиці, де я ділюся розборами й готовими інструментами для конкретних задач:\nhttps://imatrof.com?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=youtube-230-ai-news&utm_content=primary",
       "suggested_response": "Показати обмеження моделей на живих прикладах і коли чекати кращих альтернатив.",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugw-oA_rc5m0WBABeaJ4AaABAg",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon"
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgxZqS4gDs5FQoMj3JJ4AaABAg",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація"
     },
     {
       "cluster": "Порівняння інструментів",
-      "count": 112,
-      "question": "Головне з чим справилась астра 6.2-це шалені витрати токенів, зараз дісно стала економна. Чекаєм наступні моделі ,які будуть кращі за фейбл 5.2 Конкуренція для нас простих споживачів найкраще що може бути)",
+      "count": 115,
+      "question": "Я не ФРОНТЕНДЕР! Привіт ;) Два тижні юзаю Neon порівнюючи з Claude на с++ і шарп. Алоритми, математика. Рахунок 3:0 NEON4high vs OPUS5.5high. 1:0 NEON4high vs Fable5.2mid. Хай не протестував. Для мене ясно хто є хто.Argon -шлак повний, добре, що прибрали. На моїх задачах Carbon high показав себе гірше Neon high",
       "suggested_response": "Зробити порівняльний breakdown з правилами: коли брати Codex, Claude Code або OpenClaw.",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugyl-sat69hFpNKhU894AaABAg",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon"
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=UgyOB3AkTc0KaD4s6S94AaABAg",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація"
     },
     {
       "cluster": "Практична користь",
-      "count": 108,
-      "question": "Що це за огляд? Половина відео про невдалу Astra, проте Neon - просто чергова модель Google?\n\nNeon - це справжній порятунок для Google і сенсація для конкурентів.\n\nПро Neon треба було робити якщо не цілий випуск, то переважну частину!",
+      "count": 111,
+      "question": "Я часто генерую зображення в ChatGPT, але для написання та перевірки промптів використовую Claude. Раніше я копіював їх вручну, проте згодом автоматизував процес через GitHub. На жаль, із зображеннями цей трюк не працює: коли ChatGPT чи Claude завантажують їх із хостингу, вони перетворюють файли на формат Base64.\n\nНа практиці це призводить до переповнення контекстного вікна токенами. Я можу завантажити лише одне зображення, після чого чат повідомляє про вичерпання ліміту, що виглядає досить безглуздо. Чи можете ви щось порадити?",
       "suggested_response": "Дати 2-3 робочі кейси з результатом, вартістю помилки й фінальним ROI.",
-      "comment_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw&lc=Ugw4TO4VHPDBgEqClAR4AaABAg",
-      "video_url": "https://www.youtube.com/watch?v=TWwW-2qXhIw",
-      "video_title": "НОВИНИ AI: GPT-6.2, IPO Anthropic і нова Gemini 4 Neon"
+      "comment_url": "https://www.youtube.com/watch?v=bTT2e0pAOvw&lc=Ugw0vWrI63HCpaLa84h4AaABAg",
+      "video_url": "https://www.youtube.com/watch?v=bTT2e0pAOvw",
+      "video_title": "Чому я більше не копіюю все в ChatGPT?"
     },
     {
       "cluster": "Безпека і доступи",
-      "count": 105,
-      "question": "Чекайте, а чому ви вважаєте орієнтацію на ринок кінцевого споживача обмеженим? ану згадайте мобільний зв'язок - лише бізнесмени на початку мали а тепер у кожної дитини мобіла. А згадайте інтернет. Лише в компаніях був на початку а тепер в кожному домі. А згадайте автомобілі? До Генрі Форд націлився на кінцевого споживача і який тепер ринок авто для кінцевих споживачів? Ринок приватних авто в 2 рази більший за обсягом грошей ніж ринок комерційних авто для компаній. Ви якось дуже поверзнево оцінили перспективу як на мене. життя доводить протилежне  :)",
+      "count": 109,
+      "question": "неон доступна тільки в про підписці? на чорну п'ятницю була знижка 50%, прогавив 😴",
       "suggested_response": "Пояснити безпечний setup: які доступи давати, що ізолювати локально, а що ні.",
-      "comment_url": "https://www.youtube.com/watch?v=-IQgT0rhAQ8&lc=UgzTUoVOs0EDAZil4_B4AaABAg",
-      "video_url": "https://www.youtube.com/watch?v=-IQgT0rhAQ8",
-      "video_title": "Що буде з AI далі? Як компанії будують агентів"
+      "comment_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE&lc=Ugykbk5PL4gEnA7wXOJ4AaABAg",
+      "video_url": "https://www.youtube.com/watch?v=Qug6i7XhIbE",
+      "video_title": "НОВИНИ AI: Карпаті перетворив карту США на гру в стилі Цивілізація"
     }
   ],
   "content_ideas": [
@@ -5576,57 +5592,32 @@
       "title": "Що досі ламається в GPT-5.5, Veo та генерації зображень",
       "format": "Лабораторія обмежень",
       "why_now": "Коментарі показують високий інтерес до меж інструментів, а не лише до анонсів.",
-      "evidence_count": 482,
+      "evidence_count": 492,
       "related_brands": "GPT-5.5, Veo, OpenAI"
     },
     {
       "title": "Безпечні AI-агенти на твоєму комп'ютері: які доступи реально окей",
       "format": "Пояснення + чекліст",
       "why_now": "Безпека і доступи викликають емоцію, тому тема має потенціал для сильної дискусії й збережень.",
-      "evidence_count": 440,
+      "evidence_count": 446,
       "related_brands": "Hostinger, Google, Apple"
     },
     {
       "title": "Codex vs Claude Code vs OpenClaw: дерево вибору для реальної роботи",
       "format": "Порівняння + живе демо",
       "why_now": "Аудиторії потрібне не ще одне wow-відео, а чіткі правила вибору інструмента під задачу.",
-      "evidence_count": 387,
+      "evidence_count": 396,
       "related_brands": "Codex, Claude Code, OpenClaw"
     },
     {
       "title": "Як інтегрувати рекламу й не втрачати довіру аудиторії",
       "format": "Мета-епізод / стратегія каналу",
       "why_now": "Є відчутний запит на кращий баланс між інтеграцією та чистою користю відео.",
-      "evidence_count": 368,
+      "evidence_count": 373,
       "related_brands": "Hostinger"
     }
   ],
   "activity": [
-    {
-      "date": "2026-11-11",
-      "label": "11 листопада 2026",
-      "count": 6
-    },
-    {
-      "date": "2026-11-12",
-      "label": "12 листопада 2026",
-      "count": 2
-    },
-    {
-      "date": "2026-11-13",
-      "label": "13 листопада 2026",
-      "count": 9
-    },
-    {
-      "date": "2026-11-14",
-      "label": "14 листопада 2026",
-      "count": 7
-    },
-    {
-      "date": "2026-11-15",
-      "label": "15 листопада 2026",
-      "count": 4
-    },
     {
       "date": "2026-11-16",
       "label": "16 листопада 2026",
@@ -5650,34 +5641,59 @@
     {
       "date": "2026-11-23",
       "label": "23 листопада 2026",
+      "count": 5
+    },
+    {
+      "date": "2026-11-24",
+      "label": "24 листопада 2026",
+      "count": 6
+    },
+    {
+      "date": "2026-11-25",
+      "label": "25 листопада 2026",
       "count": 2
+    },
+    {
+      "date": "2026-11-27",
+      "label": "27 листопада 2026",
+      "count": 8
+    },
+    {
+      "date": "2026-11-28",
+      "label": "28 листопада 2026",
+      "count": 5
+    },
+    {
+      "date": "2026-11-29",
+      "label": "29 листопада 2026",
+      "count": 11
     }
   ],
   "excel_preview": [
     {
       "theme": "Можливості моделей і порівняння",
-      "count": 346,
+      "count": 354,
       "intensity": 1.0
     },
     {
       "theme": "Інфраструктура, приватність і локальний запуск",
-      "count": 251,
-      "intensity": 0.725
+      "count": 255,
+      "intensity": 0.72
     },
     {
       "theme": "ШІ-агенти та робочі процеси розробки",
-      "count": 231,
-      "intensity": 0.668
+      "count": 237,
+      "intensity": 0.669
     },
     {
       "theme": "Фідбек по контенту та інтеграціях",
-      "count": 212,
-      "intensity": 0.613
+      "count": 214,
+      "intensity": 0.605
     },
     {
       "theme": "Новини про ШІ та кураторство",
-      "count": 186,
-      "intensity": 0.538
+      "count": 191,
+      "intensity": 0.54
     }
   ],
   "workflow": [
